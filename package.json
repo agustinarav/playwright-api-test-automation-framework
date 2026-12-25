@@ -1,0 +1,13 @@
+{
+  "name": "playwright-api-test-automation-framework",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test:api": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/bun": "latest",
+    "joi": "^18.3.2"
+  }
+}
